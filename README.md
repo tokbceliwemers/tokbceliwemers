@@ -1,7 +1,3 @@
-### Hi, I'm skaya
-
-I build fast reinforcement-learning environments and self-play training systems — native engines, vectorized rollouts, evaluation gauntlets, and the tooling that makes experiments trustworthy. Interested in RL engineering, post-training infrastructure, and evals at scale.
-
 #### Featured project: [Poddavki](https://github.com/tokbceliwemers/poddavki)
 
 C++20 engine and self-play RL framework for Russian giveaway draughts, with pre-trained models and a playable GUI:
@@ -16,6 +12,7 @@ C++20 engine and self-play RL framework for Russian giveaway draughts, with pre-
 #### Also here
 
 - [**erdos-787-progress**](https://github.com/tokbceliwemers/erdos-787-progress) — partial results and Pure Lean 4 formalizations on Erdős Problem 787 (exact thresholds, witnesses, lattice-ball bounds)
+  [![Asymptotic Landscape](https://github.com/tokbceliwemers/erdos-787-progress/blob/main/figures/asymptotic_landscape_audit.png)](https://github.com/tokbceliwemers/erdos-787-progress)
 - [**dota2-ppo-research**](https://github.com/tokbceliwemers/dota2-ppo-research) — local Dota 2 PPO research: replay bootstrap, calibrated headless pretraining, exact local-lobby lane evaluation
 - [**pequalnp-proofs**](https://github.com/tokbceliwemers/pequalnp-proofs) — Lean 4 proofs from the public AI attempt at P vs NP
 
