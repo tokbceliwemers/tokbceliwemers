@@ -14,7 +14,7 @@ C++20 engine and self-play RL framework for Russian giveaway draughts, with pre-
 - [**erdos-787-progress**](https://github.com/tokbceliwemers/erdos-787-progress) - partial results and Pure Lean 4 formalizations on Erdős Problem 787 (exact thresholds, witnesses, lattice-ball bounds)
   [![Asymptotic Landscape](https://github.com/tokbceliwemers/erdos-787-progress/blob/main/figures/asymptotic_landscape_audit.png)](https://github.com/tokbceliwemers/erdos-787-progress)
 - [**dota2-ppo-research**](https://github.com/tokbceliwemers/dota2-ppo-research) - local Dota 2 PPO research: replay bootstrap, calibrated headless pretraining, exact local-lobby lane evaluation
-- [**gta-v-mod-manager**](https://github.com/tokbceliwemers/gta-v-mod-manager) - mod manager that helps you to download mods from [**gta5-mods.com**](https://www.gta5-mods.com/) and install it for Enhanced and Legacy
+- [**gta-v-mod-manager**](https://github.com/tokbceliwemers/gta-v-mod-manager) - mod manager that helps you download mods from [**gta5-mods.com**](https://www.gta5-mods.com/) and install it for Enhanced and Legacy
 - [![overview](https://github.com/tokbceliwemers/gta-v-mod-manager/blob/main/Overview.png)](https://github.com/tokbceliwemers/gta-v-mod-manager/blob/main/Overview.png)
 
   I just have ideas
