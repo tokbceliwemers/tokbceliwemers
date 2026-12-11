@@ -16,6 +16,4 @@ C++20 engine and self-play RL framework for Russian giveaway draughts, with pre-
 - [**dota2-ppo-research**](https://github.com/tokbceliwemers/dota2-ppo-research) — local Dota 2 PPO research: replay bootstrap, calibrated headless pretraining, exact local-lobby lane evaluation
 - [**pequalnp-proofs**](https://github.com/tokbceliwemers/pequalnp-proofs) — Lean 4 proofs from the public AI attempt at P vs NP
 
-#### Toolbox
-
-C++20 · Python · PyTorch · vectorized environments · MCTS / alpha-beta search · PPO & self-play training · evaluation harnesses & statistical gauntlets · Lean 4
+  I just have ideas
